@@ -1,0 +1,219 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.radio-app {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(20, 30, 48, 0.85);
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.app-header {
+  padding: 25px 30px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(10, 20, 35, 0.8);
+}
+
+.app-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4fc3f7;
+}
+
+.app-title i {
+  font-size: 1.6rem;
+}
+
+ .search-container {
+  position: relative;
+  width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 15px 20px 15px 50px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #ffffff33;
+  border-radius: 50px;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+ .search-input:focus {
+  outline: none;
+  border-color: #4fc3f7;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 2px rgba(79, 195, 247, 0.2);
+}
+
+.search-icon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.2rem;
+}
+
+ .radio-content {
+  padding: 40px 30px 50px;
+  text-align: center;
+}
+
+.radio-station {
+  margin-bottom: 40px;
+}
+
+.station-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #bbdefb;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.station-frequency {
+  font-size: 5rem;
+  font-weight: 800;
+  color: #4fc3f7;
+  text-shadow: 0 5px 15px rgba(79, 195, 247, 0.3);
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.frequency-unit {
+  font-size: 2rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+  margin-left: 5px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.control-btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 1.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.control-btn:hover {
+  background: rgba(79, 195, 247, 0.2);
+  border-color: rgba(79, 195, 247, 0.5);
+  transform: scale(1.05);
+}
+
+.play-btn {
+  width: 90px;
+  height: 90px;
+  background: linear-gradient(135deg, #4fc3f7, #2196f3);
+  border: none;
+  font-size: 2.5rem;
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.4);
+}
+
+.play-btn:hover {
+  background: linear-gradient(135deg, #29b6f6, #1976d2);
+  box-shadow: 0 10px 25px rgba(33, 150, 243, 0.5);
+  transform: scale(1.08);
+}
+
+@media (max-width: 600px) {
+.radio-app {
+  border-radius: 20px;
+}
+
+.app-header, .radio-content {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.station-frequency {
+  font-size: 4rem;
+}
+
+.station-name {
+  font-size: 1.5rem;
+}
+
+.controls {
+  gap: 20px;
+}
+
+.control-btn {
+  width: 60px;
+  height: 60px;
+  font-size: 1.5rem;
+}
+
+.play-btn {
+  width: 80px;
+  height: 80px;
+  font-size: 2.2rem;
+}
+
+}
+
+@media (max-width: 400px) {
+.station-frequency {
+  font-size: 3.2rem;
+}
+
+.station-name {
+  font-size: 1.3rem;
+}
+
+.controls {
+  gap: 15px;
+}
+
+.control-btn {
+  width: 55px;
+  height: 55px;
+}
+
+.play-btn {
+  width: 70px;
+  height: 70px;
+}
+
+}
